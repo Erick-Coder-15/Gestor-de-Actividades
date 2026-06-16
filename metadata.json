@@ -1,0 +1,6 @@
+{
+  "name": "Gestión de Actividades",
+  "description": "Sistema de gestión colectiva de actividades y usuarios con autenticación y control de roles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
